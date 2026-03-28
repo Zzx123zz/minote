@@ -1,0 +1,4 @@
+#Sun Mar 09 16:24:57 CST 2025
+base.0=D\:\\ideaProjects\\Notes-master\\app\\build\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
